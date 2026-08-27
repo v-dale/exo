@@ -105,7 +105,7 @@
     "tsx": "^4.19.0",
     "typescript": "^5.8.0",
     "typescript-eslint": "^8.57.2",
-    "vite": "^6.0.5"
+    "vite": "^6.4.3"
   },
   "build": {
     "appId": "com.exo",
